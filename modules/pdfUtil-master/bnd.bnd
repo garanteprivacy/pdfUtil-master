@@ -1,0 +1,21 @@
+Bundle-Name: pdfUtil-master
+Bundle-SymbolicName: pdfUtil
+Bundle-Version: 1.0.0
+Export-Package: pdfUtil.constants
+
+Bundle-ClassPath:.,\
+libs/itextpdf-5.5.13.jar,\
+libs/xmlworker-5.5.13.jar, \
+libs/jsoup-1.11.3.jar, \
+libs/org.freemarker-2.3.23.LIFERAY-PATCHED-4.jar, \
+  
+-includeresource:libs/itextpdf-5.5.13.jar=itextpdf-5.5.13.jar,\
+libs/xmlworker-5.5.13.jar=xmlworker-5.5.13.jar,\
+libs/jsoup-1.11.3.jar=jsoup-1.11.3.jar,\
+libs/itext-licensekey-3.0.6.jar=itext-licensekey-3.0.6.jar,\
+libs/org.freemarker-2.3.23.LIFERAY-PATCHED-4.jar=org.freemarker-2.3.23.LIFERAY-PATCHED-4.jar, \
+
+Import-Package = !org.apache.jcp.xml.dsig.internal.dom,!org.bouncycastle.*,\
+!com.itextpdf.*,freemarker.*,!com.sun.org.apache.xml.internal.utils,\
+!com.sun.org.apache.xpath.*,!org.apache.log,!org.mozilla.javascript,!org.python.*,\
+!org.zeroturnaround.*,*
